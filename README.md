@@ -1,15 +1,3 @@
-# Hi there, I'm Kuteesa Tendo Jeremiah 👋
-
-### 🚀 Aspiring AI / ML Engineer
-
-I'm a passionate developer focused on building intelligent systems, working with data, and exploring the frontiers of Artificial Intelligence and Machine Learning. 
-
-- 🔭 **Currently learning:** Advanced Deep Learning, Neural Networks & MLOps
-- 🛠️ **Tech Stack:** Python, PyTorch, TensorFlow, Pandas, NumPy, Scikit-Learn
-- 🎯 **Goals:** Building scalable ML models that solve real-world problems
-- 💬 **Ask me about:** Python, Data Analysis, and Machine Learning concepts
-- 📫 **How to reach me:** [kuteesatendo@gmail.com ]
-
 - # 💫 About Me:
 # Hi there, I'm Kuteesa Tendo Jeremiah 👋<br><br>### 🚀 Aspiring AI / ML Engineer<br><br>I'm a passionate developer focused on building intelligent systems, working with data, and exploring the frontiers of Artificial Intelligence and Machine Learning. <br><br>- 🔭 **Currently learning:** Advanced Deep Learning, Neural Networks & MLOps<br>- 🛠️ **Tech Stack:** Python, PyTorch, TensorFlow, Pandas, NumPy, Scikit-Learn<br>- 🎯 **Goals:** Building scalable ML models that solve real-world problems<br>- 💬 **Ask me about:** Python, Data Analysis, and Machine Learning concepts<br>- 📫 **How to reach me:** [kuteesatendo@gmail.com ]
 
